@@ -1,8 +1,4 @@
-title: Welcome to Markdown Viewer
-description: A GitHub-style Markdown renderer with live preview, math, diagrams, and export support.
-author: ThisIs-Developer
-tags: ["markdown", "preview", "mermaid", "latex", "open-source"]
----
+
 
 # Welcome to Markdown Viewer
 
